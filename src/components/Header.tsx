@@ -7,15 +7,15 @@ export function Header() {
       <div className="container-shell flex h-24 items-center justify-between">
         <Link
           href="/"
-          className="relative block h-[82px] w-[152px] overflow-hidden rounded-md border border-[#981f2d]/60 bg-[#f4c542] shadow-[0_0_28px_rgba(244,197,66,0.22)]"
+          className="relative block h-[82px] w-[152px] overflow-hidden rounded-md border border-[#981f2d]/60 bg-[#22090d] shadow-[0_0_28px_rgba(244,197,66,0.22)]"
           aria-label="New Famous Tailor home"
         >
           <Image
-            src="/images/new-famous-tailor-logo-yellow-red-bold.png"
+            src="/images/new-famous-tailor-logo-burgundy.webp"
             alt="New Famous Tailor logo"
             fill
             sizes="152px"
-            className="object-contain object-left"
+            className="object-contain"
             priority
           />
         </Link>
