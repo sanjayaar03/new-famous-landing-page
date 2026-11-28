@@ -11,10 +11,11 @@ export function Header() {
           aria-label="New Famous Tailor home"
         >
           <Image
-            src="/images/new-famous-tailor-logo-burgundy.webp"
+            src="/images/new-famous-tailor-logo-burgundy-4k.webp"
             alt="New Famous Tailor logo"
             fill
             sizes="152px"
+            quality={90}
             className="object-contain"
             priority
           />
